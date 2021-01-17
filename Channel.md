@@ -4,22 +4,32 @@ Represents a YouTube channel
 
 ## Properties
 
-> king: string
+> **king: string**<br>
+> Type of YouTube item: "youtube#channel"
 
-> id: string
+> **id: string**<br>
+> YouTube id of the channel
 
-> title: string
+> **title: string**<br>
+> Title of the channel
 
-> description: string
+> **description: string**<br>
+> Description of the channel
 
-> customUrl: string
+> **customUrl: string**<br>
+> Custom URL of the channel
 
-> publishedAt: Date
+> **publishedAt: Date**<br>
+> Creation date of the channel
 
-> thumbnails: Object
+> **thumbnails: Object**<br>
+> Collection of the channel thumbnail with different sizes
 
-> defaultLanguage: string
+> **defaultLanguage: string**<br>
+> Default language of the channel
 
-> country: string
+> **country: string**<br>
+> Country of the channel
 
-> playlists: Playlist
+> **playlists: Playlist**<br>
+> Playlist manager of the channel
