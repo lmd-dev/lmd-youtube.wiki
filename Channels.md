@@ -5,6 +5,7 @@ Channels manager used to list YouTube channels from query.
 ## Properties
 
 > **cache: Channel[]**
+>
 > Array of loaded channels from the last call of list function.
 
 ## Methods
