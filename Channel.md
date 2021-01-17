@@ -1,4 +1,4 @@
-# Channel
+# YTChannel
 
 Represents a YouTube channel
 
@@ -38,5 +38,11 @@ Represents a YouTube channel
 > Country of the channel<br>
 > Require **snippet** value for the **part** attribut of the query 
 
-> **playlists: Playlist**<br>
-> Playlist manager of the channel
+> **playlists: YTPlaylist**<br>
+> Playlists manager of the channel
+
+## Methods
+
+### searchVideos(query: SearchVideoQuery): YTVideo[]
+
+Search for videos of the current channel with extended search options
