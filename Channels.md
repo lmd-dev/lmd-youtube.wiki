@@ -14,9 +14,6 @@ Channels manager used to list YouTube channels from query.
 Returns an array of YouTube channels matching with the query properties
 
 **ChannelQueryProperties attributs**
-> **forUsername [required if "id" attribut is not defined]**
-> - Specifies a YouTube username, thereby requesting the channel associated with that username.
-
 > **id [required if "forUsername" attribut is not defined]**
 > - Specifies a comma-separated list of the YouTube channel ID(s) for the resource(s) that are being retrieved. 
 
