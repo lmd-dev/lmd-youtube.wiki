@@ -12,6 +12,7 @@ Represents a YouTube channel
 
 > **title: string**<br>
 > Title of the channel
+> Require **snippet** value for the **part** attribut of the query 
 
 > **description: string**<br>
 > Description of the channel
