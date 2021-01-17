@@ -48,6 +48,10 @@ Represents a YouTube channel
 Search for videos of the current channel with extended search options
 
 **ChannelQueryProperties attributs**
+
+> maxResults: number [optional]
+> - Specifies the maximum number of items that should be returned in the result set. Acceptable values are 0 to 50, inclusive. If not defined, all videos will be listed
+
 > order: string [optional]
 > - Specifies the method that will be used to order resources in the API response. The default value is relevance.
 > - Possible values: "date" | "relevance" | "rating" | "title" | "viewCount" 
@@ -55,9 +59,6 @@ Search for videos of the current channel with extended search options
 > part: string [optional]
 > - Specifies a comma-separated list of one or more channel resource properties that the API response will include.
 > - Possible values: "snippet"
-
-> maxResults: number [optional]
-> - Specifies the maximum number of items that should be returned in the result set. Acceptable values are 0 to 50, inclusive. If not defined, all videos will be listed
 
 > publishedAfter: Date [optional]
 > - Indicates that the API response should only contain resources created at or after the specified time.
